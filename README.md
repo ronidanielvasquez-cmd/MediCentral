@@ -16,12 +16,6 @@ Proyecto académico — Tercera entrega · 2026
 
 ---
 
-## Capturas
-
-\<table>   \<tr>     \<td align="center">\<b>Inicio de sesión\</b>\<br>\<img src="Documentation/capturas/login.png" width="400">\</td>     \<td align="center">\<b>Inicio\</b>\<br>\<img src="Documentation/capturas/inicio.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>Pacientes\</b>\<br>\<img src="Documentation/capturas/pacientes.png" width="400">\</td>     \<td align="center">\<b>Agenda de citas\</b>\<br>\<img src="Documentation/capturas/citas.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>Consulta médica\</b>\<br>\<img src="Documentation/capturas/consulta.png" width="400">\</td>     \<td align="center">\<b>Expediente del paciente\</b>\<br>\<img src="Documentation/capturas/expediente.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>Línea de tiempo\</b>\<br>\<img src="Documentation/capturas/expediente-linea-tiempo.png" width="400">\</td>     \<td align="center">\<b>Gráficas de signos vitales\</b>\<br>\<img src="Documentation/capturas/expediente-graficas.png" width="400">\</td>   \</tr> \</table>
-
----
-
 ## Características principales
 
 - **Inicio:** estadísticas y resumen de la actividad del centro médico.
