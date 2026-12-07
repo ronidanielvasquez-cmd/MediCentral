@@ -7,9 +7,6 @@ Sistema web para gestionar pacientes, citas, consultas médicas, recetas y exám
 
 
 
-\
-
-
 **Universidad Nacional Autónoma de Honduras (UNAH)**
 Ingeniería en Sistemas · Fundamentos de Bases de Datos
 Proyecto académico — Tercera entrega · 2026
