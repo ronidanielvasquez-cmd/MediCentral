@@ -76,7 +76,12 @@ MediCentral/
 │   ├── Funciones/
 │   └── Procedimientos/
 ├── Documentation/
-│   └── capturas/
+├── Diccionario_de_Datos.pdf
+├── Prototipos_No_Funcionales.pdf
+├── Manual_de_Usuario.pdf
+├── Manual_Tecnico.pdf
+├── Modelo_Relacional.png
+├── Modelo_Entidad_Relacion.png
 └── README.md
 ```
 
